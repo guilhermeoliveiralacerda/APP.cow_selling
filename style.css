@@ -1,0 +1,99 @@
+body{
+    background-color: rgb(215, 215, 215);
+    margin: 0;
+}
+
+.carta{
+    background-color: rgb(255, 255, 255);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: auto;
+    width: 400px;
+    margin: auto;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    border-radius: 20px;
+}
+
+#peso, #preco{
+    display: flex;
+    margin: 5px;
+    border-radius: 5px;
+    height: 20px;
+    border-color: rgb(215, 215, 215);
+}
+
+button{
+    display: flex;
+    background-color: chocolate;
+    height: 30px;
+    width: 250px;
+    display: inline;
+    margin-bottom: 5px;
+}
+
+#resultado-container {
+    background-color:rgb(215, 215, 215);
+    padding: 15px;
+    border-radius: 10px;
+    margin-top: 20px;
+    margin-bottom: 15px;
+    border: 1px dashed blanchedalmond;
+}
+
+.preco-final {
+    font-size: 1.5em;
+    font-weight: bold;
+    color: #2ecc71; /* Verde cor de nota de cem! */
+}
+
+h3 {
+    margin-top: 0;
+    color:chocolate;
+}
+
+/* Adicione isso ao seu CSS */
+button:active {
+    transform: scale(0.95); /* Dá aquele efeito de apertar de verdade */
+}
+
+button:hover {
+    background-color: #d2691e; /* Muda um pouco o tom do chocolate ao passar o mouse */
+    cursor: pointer;
+}
+
+.carta {
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1); /* Deixa a carta "flutuando" no fundo */
+    padding-bottom: 20px; /* Garante um respiro no final */
+}
+
+input {
+    padding: 10px; /* Aumenta o espaço interno pro texto não ficar espremido */
+    width: 80%;    /* Deixa o input mais largo e padrão */
+}
+
+/* Isso aqui faz as bolinhas e os nomes ficarem na mesma linha */
+.grupo-radio {
+    display: flex;
+    flex-direction: row; /* Força a ficar lado a lado */
+    justify-content: center; /* Centraliza o grupo na carta */
+    gap: 20px; /* Dá um espacinho entre o Macho e a Fêmea */
+    margin-bottom: 10px;
+    width: 100%;
+}
+
+/* Ajuste pros labels não ficarem espremidos */
+.grupo-radio label {
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    gap: 5px; /* Espaço entre a bolinha e o texto */
+}
+
+/* IMPORTANTE: Remova ou ajuste o 'width: 80%' genérico para não afetar os radios */
+input[type="radio"] {
+    width: auto; /* Garante que a bolinha não tente ocupar 80% da tela */
+    margin: 0;
+}

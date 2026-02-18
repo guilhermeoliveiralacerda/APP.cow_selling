@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="carta">
+        <h1>Calculador de Arrobas</h1>
+
+
+    <p>Selecione o gênero do animal</p>
+    
+    <div class="grupo-radio">
+        <label>
+            <input type="radio" name="genero" value="Macho"> Macho
+        </label>
+        <label>
+            <input type="radio" name="genero" value="Fêmea"> Fêmea
+        </label>
+    </div>
+
+    <p id="mensagem_genero"></p>
+
+    <div class="grupo-radio">
+        <label>
+            <input type="radio" name="jejum" value="Sim">Sim
+        </label>
+        <label>
+            <input type="radio" name="jejum" value="Não">Não
+        </label>
+    </div>
+
+
+<br>
+
+    <label>Peso Vivo(Kg)</label>
+    <input type="number" id="peso" placeholder="EX: 400Kg">
+
+
+
+    <label>Preço do Arroba(@)</label>
+    <input type="number" id="preco" placeholder="EX: R$250,00">
+
+<br>
+
+    <button onclick="Calcular_peso()">Calcular</button>
+    
+<br>
+
+    <button onclick="CalcularRapido()">Calcular com Rendimento Diferente</button>
+
+<div id="resultado-container" style="display: none;">
+    <hr>
+    <h3>Resumo do Negócio:</h3>
+    <p>Arrobas Totais: <span id="res-arrobas"></span></p>
+    <p class="preco-final">Total: R$ <span id="res-preco"></span></p>
+</div>
+
+
+
+</div>
+
+
+
+    
+
+    <script src="script.js"></script>
+</body>
+</html>
